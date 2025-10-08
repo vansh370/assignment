@@ -1,0 +1,30 @@
+//find the smallest element in 1D array:-
+#include <stdio.h>
+
+int main() 
+{
+    int n, i, arr[100], smallest;
+
+    printf("Enter the number of elements: ");
+    scanf("%d", &n);
+
+    printf("Enter %d elements:\n", n);
+    for(i = 0; i < n; i++) 
+    {
+        scanf("%d", &arr[i]);
+    }
+
+    smallest = arr[0];
+
+    for(i = 1; i < n; i++)
+    {
+        if(arr[i] < smallest)
+        {
+            smallest = arr[i];
+        }
+    }
+
+    printf("The smallest element is: %d\n", smallest);
+
+    return 0;
+}
